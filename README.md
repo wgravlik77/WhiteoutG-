@@ -2,7 +2,7 @@
   
 </p>
 
-<h1 align="center">Whiteout horor game</h1>
+<h1 align="center">Whiteout</h1>
 
 <p align="center">
  Horror game (demo test) will be developed in the future
