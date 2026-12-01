@@ -1,0 +1,9 @@
+[configuration]
+
+entry_symbol = "whiteout_init"
+compatibility_minimum = "4.7"
+
+[libraries]
+
+windows.x86_64 = "res://bin/whiteout_expedition.dll"
+linux.x86_64 = "res://bin/libwhiteout.so"
